@@ -27,3 +27,8 @@
 - Spring Boot.
 - Buenas prácticas de desarrollo.
 - Diseño de aplicaciones.
+
+---
+##  Proyectos
+
+ Próximamente compartiré los proyectos que desarrollaré para mi portafolio profesional.
