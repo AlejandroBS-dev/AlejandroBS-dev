@@ -1,16 +1,29 @@
-## Hi there 👋
+#  Hola, soy Alejandro Bustamante
 
-<!--
-**AlejandroBS-dev/AlejandroBS-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ **Estudiante de Ingeniería en Software bienvenido a mi perfil de GitHub. Aquí compartiré los proyectos que desarrollaré durante mi formación como Ingeniero en Software y aquellos que construya para seguir aprendiendo y mejorar como desarrollador backend.**
 
-Here are some ideas to get you started:
+ Me estoy especializando en desarrollo **backend con Java**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Me interesa el desarrollo en **Linux**, bases de datos y la creación de aplicaciones.
+
+ Actualmente estoy construyendo un portafolio profesional y aprendiendo nuevas tecnologías para desarrollo backend.
+
+---
+
+##  Tecnologías
+
+-  Java
+-  Linux
+-  Git & GitHub
+-  JUnit
+-  SQL
+-  Apache NetBeans
+
+---
+
+##  Actualmente aprendiendo
+
+- Desarrollo backend con Java.
+- Spring Boot.
+- Buenas prácticas de desarrollo.
+- Diseño de aplicaciones.
